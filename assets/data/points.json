@@ -4443,14 +4443,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -8.507683239867374,
-     53.08715955591252
+     -8.507456353803057,
+     53.08522975081255
     ]
    },
    "properties": {
     "name": "Henderson's House",
     "layer": "houses",
-    "notes": "A Fahy woman married Henderson.",
+    "notes": null,
     "category": "house",
     "townland": "knockmoyle-east"
    }
@@ -6458,6 +6458,57 @@
     "layer": "buildings",
     "notes": "This school was built to replace the older school in the townland, it is now disused.",
     "category": "school",
+    "townland": "knockmoyle-east"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.496550427904177,
+     53.08676052206866
+    ]
+   },
+   "properties": {
+    "name": "The High Road",
+    "layer": "placenames",
+    "notes": null,
+    "category": "road",
+    "townland": "knockmoyle-east"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.516953365340111,
+     53.08377400967322
+    ]
+   },
+   "properties": {
+    "name": "Mary Anne Rice's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "knockmoyle-east"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.516070598664124,
+     53.084038692349445
+    ]
+   },
+   "properties": {
+    "name": "Boland's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
     "townland": "knockmoyle-east"
    }
   },
@@ -12358,6 +12409,1587 @@
     "notes": "Then McDonagh's.",
     "category": "house",
     "townland": "carrowcrin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.416442971401777,
+     53.09604629475125
+    ]
+   },
+   "properties": {
+    "name": "The Liss Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "cuilleen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.528995063242586,
+     53.08103605162634
+    ]
+   },
+   "properties": {
+    "name": "The Wastelands Cross",
+    "layer": "placenames",
+    "notes": null,
+    "category": "crossroads",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.507436782565346,
+     53.08403009629702
+    ]
+   },
+   "properties": {
+    "name": "The Mire",
+    "layer": "placenames",
+    "notes": null,
+    "category": "bog",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.496036332350286,
+     53.086794988666234
+    ]
+   },
+   "properties": {
+    "name": "Silke's Cross",
+    "layer": "placenames",
+    "notes": null,
+    "category": "crossroads",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.490737826406768,
+     53.08403051891402
+    ]
+   },
+   "properties": {
+    "name": "The Well Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.49551258431814,
+     53.08362489274671
+    ]
+   },
+   "properties": {
+    "name": "Reddan's Hill",
+    "layer": "placenames",
+    "notes": null,
+    "category": "hill or hills",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.492709077803907,
+     53.08352777427003
+    ]
+   },
+   "properties": {
+    "name": "The Wet Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.492624393962263,
+     53.08230700591735
+    ]
+   },
+   "properties": {
+    "name": "The Tillage Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.492498282028109,
+     53.08089945439614
+    ]
+   },
+   "properties": {
+    "name": "The Callow",
+    "layer": "placenames",
+    "notes": "Pronounced \"Calla\".",
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.493061093336042,
+     53.079275844307354
+    ]
+   },
+   "properties": {
+    "name": "The Bog",
+    "layer": "placenames",
+    "notes": null,
+    "category": "bog",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.490358850466349,
+     53.07946045575327
+    ]
+   },
+   "properties": {
+    "name": "The Bush Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.486798413006673,
+     53.07804413555237
+    ]
+   },
+   "properties": {
+    "name": "The Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.48851428524635,
+     53.07695787929631
+    ]
+   },
+   "properties": {
+    "name": "The Well Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.48902905238634,
+     53.07790490531685
+    ]
+   },
+   "properties": {
+    "name": "The Hill",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.488893004181044,
+     53.080020552724584
+    ]
+   },
+   "properties": {
+    "name": "The Meadow",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.450604230314266,
+     53.11589006582309
+    ]
+   },
+   "properties": {
+    "name": "The Car Field",
+    "layer": "placenames",
+    "notes": "This is called the Car Field because there was a car parked in it for years.",
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.447271904997217,
+     53.11605200850901
+    ]
+   },
+   "properties": {
+    "name": "Fahy's",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.444961599767831,
+     53.116267659548846
+    ]
+   },
+   "properties": {
+    "name": "The Red Gate",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.44548447493506,
+     53.11709794881175
+    ]
+   },
+   "properties": {
+    "name": "The Hill Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.444170803818299,
+     53.1169705514099
+    ]
+   },
+   "properties": {
+    "name": "Soccer Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.445655648870078,
+     53.11855907084936
+    ]
+   },
+   "properties": {
+    "name": "The Well Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.450350096854436,
+     53.1257192637734
+    ]
+   },
+   "properties": {
+    "name": "Carroll's Hill",
+    "layer": "placenames",
+    "notes": null,
+    "category": "hill or hills",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.446665363530792,
+     53.123477441382036
+    ]
+   },
+   "properties": {
+    "name": "Lisheeny Cross",
+    "layer": "placenames",
+    "notes": null,
+    "category": "crossroads",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.456142665137612,
+     53.12599446293918
+    ]
+   },
+   "properties": {
+    "name": "The Island",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.449560121856702,
+     53.09451487068431
+    ]
+   },
+   "properties": {
+    "name": "Monahan's",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "ballynakill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.450817297960231,
+     53.09546523895692
+    ]
+   },
+   "properties": {
+    "name": "The New Line",
+    "layer": "placenames",
+    "notes": null,
+    "category": "road",
+    "townland": "ballynakill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.453847485332485,
+     53.09709541742497
+    ]
+   },
+   "properties": {
+    "name": "Micky's Field",
+    "layer": "placenames",
+    "notes": "Refers to Micky Coleman.",
+    "category": "field",
+    "townland": "ballynakill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.452166228278765,
+     53.1295358316623
+    ]
+   },
+   "properties": {
+    "name": "Ballinasack Bridge",
+    "layer": "placenames",
+    "notes": "A wedding used to never cross over this bridge, they would go down Drim instead.",
+    "category": "bridge",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.447792870589323,
+     53.12834128519586
+    ]
+   },
+   "properties": {
+    "name": "Brusla Boreen",
+    "layer": "placenames",
+    "notes": "Pronounced \"Brushla Bowreen\".",
+    "category": "road",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.449752108060276,
+     53.130938481423186
+    ]
+   },
+   "properties": {
+    "name": "The Garden",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.426700044653336,
+     53.09667193399673
+    ]
+   },
+   "properties": {
+    "name": "Kennedy's Cross",
+    "layer": "placenames",
+    "notes": null,
+    "category": "crossroads",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.42816414723682,
+     53.09776322616656
+    ]
+   },
+   "properties": {
+    "name": "Kennedy's Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.433363175078352,
+     53.096100606838746
+    ]
+   },
+   "properties": {
+    "name": "Carraig",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43563900899802,
+     53.095859930856534
+    ]
+   },
+   "properties": {
+    "name": "The Hollow Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.443186130040782,
+     53.09462348723604
+    ]
+   },
+   "properties": {
+    "name": "The Callows",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.434463940604955,
+     53.11554602914786
+    ]
+   },
+   "properties": {
+    "name": "The Big Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432740244933125,
+     53.11555017282639
+    ]
+   },
+   "properties": {
+    "name": "The Callow",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.438201753455568,
+     53.117584604948014
+    ]
+   },
+   "properties": {
+    "name": "The Bush Field",
+    "layer": "placenames",
+    "notes": "There is a fairy bush in this field.",
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.436738704436143,
+     53.11524178117482
+    ]
+   },
+   "properties": {
+    "name": "Tobar Mac Duagh",
+    "layer": "placenames",
+    "notes": "The water from this well is said to have a cure for sore eyes.",
+    "category": "well",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.436727765526623,
+     53.11517568454506
+    ]
+   },
+   "properties": {
+    "name": "The Well Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.438202840478928,
+     53.11480766027282
+    ]
+   },
+   "properties": {
+    "name": "Killcurragh Graveyard",
+    "layer": "placenames",
+    "notes": null,
+    "category": "graveyard, cemetary, burial ground",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.437473090495327,
+     53.11522558587495
+    ]
+   },
+   "properties": {
+    "name": "The Hurling Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.434022206400432,
+     53.119779616950744
+    ]
+   },
+   "properties": {
+    "name": "The Angle",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432927788151684,
+     53.120041718151114
+    ]
+   },
+   "properties": {
+    "name": "Carrowcrin Cross",
+    "layer": "placenames",
+    "notes": null,
+    "category": "crossroads",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.414536046669271,
+     53.08492918443182
+    ]
+   },
+   "properties": {
+    "name": "The Coarsepark",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "coarseparks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.418586136622459,
+     53.083937282836686
+    ]
+   },
+   "properties": {
+    "name": "The Wood",
+    "layer": "placenames",
+    "notes": null,
+    "category": "wood",
+    "townland": "coarseparks"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.42368991819213,
+     53.09552619409877
+    ]
+   },
+   "properties": {
+    "name": "Murray's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cuilleen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.523823567878255,
+     53.075927737876434
+    ]
+   },
+   "properties": {
+    "name": "Halloran's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.527635343842816,
+     53.07129378270969
+    ]
+   },
+   "properties": {
+    "name": "Blackton's House",
+    "layer": "houses",
+    "notes": "We were told they never lived in this house, their old house was in Derreennamucka.",
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.550789605604633,
+     53.0774301789431
+    ]
+   },
+   "properties": {
+    "name": "Dooley's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.536441702529059,
+     53.07386508826706
+    ]
+   },
+   "properties": {
+    "name": "Jenning's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.496293965798348,
+     53.086552660366664
+    ]
+   },
+   "properties": {
+    "name": "Silke's House",
+    "layer": "houses",
+    "notes": "Mary Silke was born on 8/10/1869 and she is said to have been a \"Bean Feasa\".\n\nShe was said to have been connected with hares and there are always hares in the field where the house is. We were told a story about a man from Barratoor who was passing called into Mary Silke's house looking for a light for his pipe, but sitting in front of the fire instead of Mary Silke was a big hare. That finished the light!\n\nIt was also said that when people from this area would go to Biddy Early she would ask them why they came to her when they have a woman as good as her beside them. This is very unlikely to be true given that Mary Silke was 5 when Biddy Early died in 1874.\n\nMary Silke died on 17/02/1929.",
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.550404312006151,
+     53.07480842104076
+    ]
+   },
+   "properties": {
+    "name": "Sutton's House",
+    "layer": "houses",
+    "notes": "Sutton's are also called \"Suckly's\" or \"Soughly's\".",
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.516338779220726,
+     53.08362813045565
+    ]
+   },
+   "properties": {
+    "name": "Boland's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cloghvoley"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.490868142204604,
+     53.083393390600236
+    ]
+   },
+   "properties": {
+    "name": "Finn's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.492197805502594,
+     53.0852219435812
+    ]
+   },
+   "properties": {
+    "name": "Johnny Gardiner's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.493722214479208,
+     53.08413650166132
+    ]
+   },
+   "properties": {
+    "name": "Flynn's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.495205170412198,
+     53.083791014453496
+    ]
+   },
+   "properties": {
+    "name": "Reddan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.447420775172485,
+     53.11638434702781
+    ]
+   },
+   "properties": {
+    "name": "Fahy's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.450085793169858,
+     53.125737403995416
+    ]
+   },
+   "properties": {
+    "name": "Carroll's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.44126137911913,
+     53.12303932374281
+    ]
+   },
+   "properties": {
+    "name": "Quinn's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.440712577153633,
+     53.122736911692215
+    ]
+   },
+   "properties": {
+    "name": "Broderick's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.445238167012096,
+     53.12448414650193
+    ]
+   },
+   "properties": {
+    "name": "Whelan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.44284876899174,
+     53.12350681326234
+    ]
+   },
+   "properties": {
+    "name": "Rabbitte's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.444345742643511,
+     53.12350230309271
+    ]
+   },
+   "properties": {
+    "name": "Kilcar's House",
+    "layer": "houses",
+    "notes": "Then Connors'.",
+    "category": "house",
+    "townland": "lisheeny"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.446310870754578,
+     53.098639396630176
+    ]
+   },
+   "properties": {
+    "name": "Lally's House",
+    "layer": "houses",
+    "notes": "Pop Lally.",
+    "category": "house",
+    "townland": "ballynakill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.455024998389627,
+     53.091960920411694
+    ]
+   },
+   "properties": {
+    "name": "Quinn's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "ballynakill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.449766147553877,
+     53.12899079467263
+    ]
+   },
+   "properties": {
+    "name": "Rabbitte's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.442706763289943,
+     53.127337083028415
+    ]
+   },
+   "properties": {
+    "name": "Mullins' House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.439555628375468,
+     53.127961202604766
+    ]
+   },
+   "properties": {
+    "name": "Kirwan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.437913462368243,
+     53.12783281412008
+    ]
+   },
+   "properties": {
+    "name": "Downey's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.440225348857982,
+     53.127696487135005
+    ]
+   },
+   "properties": {
+    "name": "Whaly's House",
+    "layer": "houses",
+    "notes": "",
+    "category": "house",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.426293480704944,
+     53.09390865638869
+    ]
+   },
+   "properties": {
+    "name": "Larkin's House",
+    "layer": "houses",
+    "notes": "Michael Spike Larkin.",
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.425841429583429,
+     53.093437980623754
+    ]
+   },
+   "properties": {
+    "name": "Paddy Connaire's",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.426896787970465,
+     53.09675424943358
+    ]
+   },
+   "properties": {
+    "name": "Slattery's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43144760807269,
+     53.09625278617886
+    ]
+   },
+   "properties": {
+    "name": "The Doodle Shiel's",
+    "layer": "houses",
+    "notes": "The Doodle Shiel was a keener.",
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.430956165068684,
+     53.0954534966647
+    ]
+   },
+   "properties": {
+    "name": "Hardiman's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.439762445068915,
+     53.093894233717144
+    ]
+   },
+   "properties": {
+    "name": "Unknown House",
+    "layer": "houses",
+    "notes": "It was said there was a bishop born here, the name was not known.",
+    "category": "house",
+    "townland": "cregg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.434667930814824,
+     53.11643016658836
+    ]
+   },
+   "properties": {
+    "name": "Cosgrave's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.440322272250544,
+     53.11510518351547
+    ]
+   },
+   "properties": {
+    "name": "Duggan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.436609151338162,
+     53.120234117309174
+    ]
+   },
+   "properties": {
+    "name": "Foley's House",
+    "layer": "houses",
+    "notes": "Location not exact.",
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.433196518633125,
+     53.11851476801006
+    ]
+   },
+   "properties": {
+    "name": "Pete Conway's",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43407735679266,
+     53.118821119424325
+    ]
+   },
+   "properties": {
+    "name": "Laurence Conway's House",
+    "layer": "houses",
+    "notes": "Then Willie Conway's. Also known as \"Willie and Pete's\".",
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.429973643438478,
+     53.12002737258843
+    ]
+   },
+   "properties": {
+    "name": "Whaly's, Conway's Houses",
+    "layer": "houses",
+    "notes": "There are 2 houses here, not sure which is which.",
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43280428333828,
+     53.120446389012805
+    ]
+   },
+   "properties": {
+    "name": "Benny Hayes' House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432777388660789,
+     53.120437101797684
+    ]
+   },
+   "properties": {
+    "name": "Mattie Whelan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.422380566838065,
+     53.096253287557246
+    ]
+   },
+   "properties": {
+    "name": "Coen's Shop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "shop",
+    "townland": "cuilleen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.490288482624646,
+     53.07784431684412
+    ]
+   },
+   "properties": {
+    "name": "Comer's Forge",
+    "layer": "buildings",
+    "notes": null,
+    "category": "forge",
+    "townland": "gorteenayanka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.442426271864319,
+     53.11678608208139
+    ]
+   },
+   "properties": {
+    "name": "Curra Shop and Post Office",
+    "layer": "buildings",
+    "notes": null,
+    "category": "post office",
+    "townland": "derrygarriff"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.449784109818186,
+     53.130693947046815
+    ]
+   },
+   "properties": {
+    "name": "McDonagh's Mill",
+    "layer": "buildings",
+    "notes": null,
+    "category": "mill",
+    "townland": "baunyknav"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.433948642902577,
+     53.115797581767836
+    ]
+   },
+   "properties": {
+    "name": "Post Office",
+    "layer": "buildings",
+    "notes": null,
+    "category": "post office",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.433538562388883,
+     53.11565464479918
+    ]
+   },
+   "properties": {
+    "name": "Davey's Shop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "shop",
+    "townland": "curragh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.431876599573181,
+     53.120064910344595
+    ]
+   },
+   "properties": {
+    "name": "Tailor's Workshop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "other",
+    "townland": "curragh"
    }
   }
  ]

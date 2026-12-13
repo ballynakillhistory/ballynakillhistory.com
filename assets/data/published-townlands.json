@@ -248,5 +248,55 @@
     "slug": "carrowcrin",
     "name_tag": "Carrowcrin",
     "fid": 77
+  },
+  {
+    "slug": "coarseparks",
+    "name_tag": "Coarseparks",
+    "fid": 89
+  },
+  {
+    "slug": "ballynakill",
+    "name_tag": "Ballynakill",
+    "fid": 63
+  },
+  {
+    "slug": "baunyknav",
+    "name_tag": "Baunyknav",
+    "fid": 67
+  },
+  {
+    "slug": "cloghvoley",
+    "name_tag": "Cloghvoley",
+    "fid": 18
+  },
+  {
+    "slug": "cregg",
+    "name_tag": "Cregg",
+    "fid": 72
+  },
+  {
+    "slug": "cuilleen",
+    "name_tag": "Cuilleen",
+    "fid": 3
+  },
+  {
+    "slug": "curragh",
+    "name_tag": "Curragh",
+    "fid": 74
+  },
+  {
+    "slug": "derrygarriff",
+    "name_tag": "Derrygarriff",
+    "fid": 30
+  },
+  {
+    "slug": "gorteenayanka",
+    "name_tag": "Gorteenayanka",
+    "fid": 28
+  },
+  {
+    "slug": "lisheeny",
+    "name_tag": "Lisheeny",
+    "fid": 57
   }
 ]
