@@ -401,6 +401,19 @@ th, td {
 th:last-child, td:last-child {
   border-right: none;
 }
+/* phones: a table with long notes or an unbreakable web address was wider than the screen and
+   pushed the whole page sideways — tighter cells, and the Notes column (last) may wrap mid-word if it must */
+@media (max-width: 600px) {
+  th, td {
+    padding: 8px 6px;
+  }
+  td {
+    font-size: 0.9rem;
+  }
+  td:last-child {
+    overflow-wrap: anywhere;
+  }
+}
 td {
   font-weight: 400;
 }
