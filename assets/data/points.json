@@ -761,7 +761,7 @@
    "properties": {
     "name": "Leacáinte Hill",
     "layer": "placenames",
-    "notes": "Patricia Kennedy knew it as Conroy's Hill.",
+    "notes": "It was also known as \"Conroy's Hill\".",
     "category": "hill or hills",
     "townland": "laggoo"
    }
@@ -931,7 +931,7 @@
    "properties": {
     "name": "Riasc",
     "layer": "placenames",
-    "notes": "Patricia Kennedy knew this as \"Keane's Paddock\".",
+    "notes": "It was also known as \"Keane's Paddock\".",
     "category": "field",
     "townland": "laggoo"
    }
@@ -1237,7 +1237,7 @@
    "properties": {
     "name": "Phúicaise",
     "layer": "placenames",
-    "notes": "Pronounced \"Foocasha\". Not 100% sure of the location but remembers hearing that Paddy Murray's house was in \"Phúcaise\". This is possibly the place John O'Donovan was referring to here: http://places.webworld.org/place/47364.",
+    "notes": "Pronounced \"Foocasha\". It was said that Paddy Murray's house was in \"Phúicaise\". Not 100% sure of the location. This is possibly the place John O'Donovan was referring to here: http://places.webworld.org/place/47364.",
     "category": "sub-townland",
     "townland": "laggoo"
    }
@@ -1407,7 +1407,7 @@
    "properties": {
     "name": "Moran's",
     "layer": "placenames",
-    "notes": "This goes all the way down to the stream and corresponds exactly to the size of plot 1A on the Griffith Valuation.\n",
+    "notes": "This goes all the way down to the stream and corresponds exactly to the size of plot 1A on the Griffith's Valuation.\n",
     "category": "field",
     "townland": "laggoo"
    }
@@ -1560,7 +1560,7 @@
    "properties": {
     "name": "Hickey's",
     "layer": "placenames",
-    "notes": "This belonged to Hickey's from Loughatorick. There was a garden here with plum trees.",
+    "notes": "Refers to the Hickey family from Loughatorick. There was a garden here with plum trees.",
     "category": "field",
     "townland": "laggoo"
    }
@@ -1577,7 +1577,7 @@
    "properties": {
     "name": "Cnocaide Mór",
     "layer": "placenames",
-    "notes": "We heard the pronunciations \"Cnuckaja More\", \"Nuckaja More\", and \"Knockinchy More\" for this.",
+    "notes": "Pronounced \"Cnuckaja More\", \"Nuckaja More\" or \"Knockinchy More\".",
     "category": "hill or hills",
     "townland": "laggoo"
    }
@@ -1596,6 +1596,567 @@
     "layer": "placenames",
     "notes": "There is no visible trace of this burial ground any more.",
     "category": "graveyard, cemetary, burial ground",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.497876369347205,
+     53.07825795930616
+    ]
+   },
+   "properties": {
+    "name": "Edward Duggan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.490364089300574,
+     53.0694188427128
+    ]
+   },
+   "properties": {
+    "name": "Murray's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.501083101236642,
+     53.06858573355948
+    ]
+   },
+   "properties": {
+    "name": "Spain's House",
+    "layer": "houses",
+    "notes": "Martin Spain married Sarah Connaire on 12/07/1904.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.497269738144379,
+     53.067556560710145
+    ]
+   },
+   "properties": {
+    "name": "Dervan's House",
+    "layer": "houses",
+    "notes": "Catherine Fahy may have lived in the house to the north of this on the 6\" map.\n\nThis house is not recorded on the 1911 census.\n\nThis is where the Dervan family of Dervan's Shop in Loughrea came from.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.50075199114025,
+     53.06871369356466
+    ]
+   },
+   "properties": {
+    "name": "Connaire's House",
+    "layer": "houses",
+    "notes": "This is where Connaire's (still in Laggoo but in another house) came from. They were not in this house at the time of the census.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.502310996728136,
+     53.071451267882864
+    ]
+   },
+   "properties": {
+    "name": "Madden's House",
+    "layer": "houses",
+    "notes": "The Maddens moved from this house to the other house in 17B to the south-east.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.504229820859093,
+     53.06833244946323
+    ]
+   },
+   "properties": {
+    "name": "Mahony's House",
+    "layer": "houses",
+    "notes": "This house was uninhabited at the time of the 1901/1911 census.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.509287401682103,
+     53.066096383440126
+    ]
+   },
+   "properties": {
+    "name": "Murray's House",
+    "layer": "houses",
+    "notes": "\nKnown as \"Shoe Michael\".\n",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.499150364087944,
+     53.07438841698078
+    ]
+   },
+   "properties": {
+    "name": "Mahony's House",
+    "layer": "houses",
+    "notes": "This house is now a shed.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.505552203890263,
+     53.0708412982061
+    ]
+   },
+   "properties": {
+    "name": "Tuohy's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.501278395493278,
+     53.072439447181125
+    ]
+   },
+   "properties": {
+    "name": "Conroy's House",
+    "layer": "houses",
+    "notes": "Lawrence Mahony from 2B is the proprietor of land here on the Griffith's Valuation. This house is now a shed.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.504877070717564,
+     53.07778007086001
+    ]
+   },
+   "properties": {
+    "name": "Moran's House",
+    "layer": "houses",
+    "notes": "Some of these Morans went to America.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.512386482548902,
+     53.06992741251498
+    ]
+   },
+   "properties": {
+    "name": "Halloran's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.506452686726751,
+     53.07523996815588
+    ]
+   },
+   "properties": {
+    "name": "Hooban's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.505985601283143,
+     53.07430478031753
+    ]
+   },
+   "properties": {
+    "name": "Daly's House",
+    "layer": "houses",
+    "notes": "Not sure of the exact location.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.498504316032928,
+     53.06936914748464
+    ]
+   },
+   "properties": {
+    "name": "Donnellan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.500725633391022,
+     53.07405715871438
+    ]
+   },
+   "properties": {
+    "name": "Duggan's House",
+    "layer": "houses",
+    "notes": "The new house beside this was built by Jim Duggan.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.484169253166401,
+     53.06694035951681
+    ]
+   },
+   "properties": {
+    "name": "Murray's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.500102965663464,
+     53.07002357242793
+    ]
+   },
+   "properties": {
+    "name": "Bridget Madden's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.512237152734532,
+     53.069657860772345
+    ]
+   },
+   "properties": {
+    "name": "Paddy Murray's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.499250682279456,
+     53.07060939654207
+    ]
+   },
+   "properties": {
+    "name": "Larry Martin's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.503344256045494,
+     53.07429076080903
+    ]
+   },
+   "properties": {
+    "name": "Murphy's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.504546292440866,
+     53.078570054328324
+    ]
+   },
+   "properties": {
+    "name": "Conroy's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.50633769165512,
+     53.07509230018482
+    ]
+   },
+   "properties": {
+    "name": "Whitely's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.504831137667834,
+     53.066598079397714
+    ]
+   },
+   "properties": {
+    "name": "Johnny Duggan's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.488082039924063,
+     53.07163778926675
+    ]
+   },
+   "properties": {
+    "name": "Kenny's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.502266179883096,
+     53.07406498124092
+    ]
+   },
+   "properties": {
+    "name": "Cleary's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.496415933984538,
+     53.07505741708405
+    ]
+   },
+   "properties": {
+    "name": "Keane's House",
+    "layer": "houses",
+    "notes": "Patrick Keane moved from Drimkeary to here to move in with his grand-aunt Anne Duggan (Melia). Patrick married Catherine Costelloe from Atyperish.\n\nThis house was knocked and a new house built in its place.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.49636366713959,
+     53.07534082545893
+    ]
+   },
+   "properties": {
+    "name": "Duggan's House",
+    "layer": "houses",
+    "notes": "Then Keane's.",
+    "category": "house",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.48476446448982,
+     53.068705286355126
+    ]
+   },
+   "properties": {
+    "name": "Cobbler's Workshop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "building",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.499029416929536,
+     53.07066658608674
+    ]
+   },
+   "properties": {
+    "name": "Larry Martin's Workshop",
+    "layer": "buildings",
+    "notes": "Larry Martin was a carpenter.",
+    "category": "other",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.48932694770114,
+     53.06817357897052
+    ]
+   },
+   "properties": {
+    "name": "Murray's Shop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "shop",
+    "townland": "laggoo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.485834501714171,
+     53.068603711217456
+    ]
+   },
+   "properties": {
+    "name": "Cleary's Shop",
+    "layer": "buildings",
+    "notes": null,
+    "category": "shop",
     "townland": "laggoo"
    }
   },
@@ -4681,482 +5242,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -8.497876369347205,
-     53.07825795930616
-    ]
-   },
-   "properties": {
-    "name": "Edward Duggan's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.490364089300574,
-     53.0694188427128
-    ]
-   },
-   "properties": {
-    "name": "Murray's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.501083101236642,
-     53.06858573355948
-    ]
-   },
-   "properties": {
-    "name": "Spain's House",
-    "layer": "houses",
-    "notes": "Martin Spain married Sarah Connaire on 12/07/1904.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.497269738144379,
-     53.067556560710145
-    ]
-   },
-   "properties": {
-    "name": "Dervan's House",
-    "layer": "houses",
-    "notes": "Catherine Fahy may have lived in the house to the north of this on the 6\" map.\n\nThis house is not recorded on the 1911 census.\n\nThis is where Bernard Dervans family of Dervan's Shop in Loughrea came from.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.50075199114025,
-     53.06871369356466
-    ]
-   },
-   "properties": {
-    "name": "Connaire's House",
-    "layer": "houses",
-    "notes": "This is where Connaire's (still in Laggoo but in another house) came from. They were not in this house at the time of the census.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.502310996728136,
-     53.071451267882864
-    ]
-   },
-   "properties": {
-    "name": "Madden's House",
-    "layer": "houses",
-    "notes": "The Madden's moved from this house to the other house in 17B to the south-east.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.504229820859093,
-     53.06833244946323
-    ]
-   },
-   "properties": {
-    "name": "Mahony's House",
-    "layer": "houses",
-    "notes": "This house was uninhabited at the time of the 1901/1911 census.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.509287401682103,
-     53.066096383440126
-    ]
-   },
-   "properties": {
-    "name": "Murray's House",
-    "layer": "houses",
-    "notes": "\nKnown as \"Shoe Michael\".\n",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.49637518794719,
-     53.0753259472294
-    ]
-   },
-   "properties": {
-    "name": "Keane's House",
-    "layer": "houses",
-    "notes": "Patrick Keane moved from Drimkeary to here to move in with his grand-aunt Anne Duggan (Melia). Patrick married Catherine Costelloe from Atyperish.\n\nThis house was knocked and a new house built in it's place.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.499150364087944,
-     53.07438841698078
-    ]
-   },
-   "properties": {
-    "name": "Mahony's House",
-    "layer": "houses",
-    "notes": "This house is now a shed.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.505552203890263,
-     53.0708412982061
-    ]
-   },
-   "properties": {
-    "name": "Tuohy's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.501278395493278,
-     53.072439447181125
-    ]
-   },
-   "properties": {
-    "name": "Conroy's House",
-    "layer": "houses",
-    "notes": "Lawrence Mahony from 2B is the proprieter of land here on the Griffith Valuation. This house is now a shed.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.504877070717564,
-     53.07778007086001
-    ]
-   },
-   "properties": {
-    "name": "Moran's House",
-    "layer": "houses",
-    "notes": "Some of these Morans went to America.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.512386482548902,
-     53.06992741251498
-    ]
-   },
-   "properties": {
-    "name": "Halloran's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.506452686726751,
-     53.07523996815588
-    ]
-   },
-   "properties": {
-    "name": "Hooban's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.505985601283143,
-     53.07430478031753
-    ]
-   },
-   "properties": {
-    "name": "Daly's House",
-    "layer": "houses",
-    "notes": "Tony said that the house to North of this in plot 4 was Daly's. I've moved it to plot 6A because this was held by Michael Daly on the Griffith valuation although only for land. This should be checked again.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.498504316032928,
-     53.06936914748464
-    ]
-   },
-   "properties": {
-    "name": "Donnellan's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.500725633391022,
-     53.07405715871438
-    ]
-   },
-   "properties": {
-    "name": "Duggan's House",
-    "layer": "houses",
-    "notes": "The new house beside this was built by Jim Duggan.",
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.484169253166401,
-     53.06694035951681
-    ]
-   },
-   "properties": {
-    "name": "Murray's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.500102965663464,
-     53.07002357242793
-    ]
-   },
-   "properties": {
-    "name": "Bridget Madden's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.512237152734532,
-     53.069657860772345
-    ]
-   },
-   "properties": {
-    "name": "Paddy Murray's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.499250682279456,
-     53.07060939654207
-    ]
-   },
-   "properties": {
-    "name": "Larry Martin's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.503344256045494,
-     53.07429076080903
-    ]
-   },
-   "properties": {
-    "name": "Murphy's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.504546292440866,
-     53.078570054328324
-    ]
-   },
-   "properties": {
-    "name": "Conroy's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.50633769165512,
-     53.07509230018482
-    ]
-   },
-   "properties": {
-    "name": "Whitely's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.504831137667834,
-     53.066598079397714
-    ]
-   },
-   "properties": {
-    "name": "Johnny Duggan's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.488082039924063,
-     53.07163778926675
-    ]
-   },
-   "properties": {
-    "name": "Kenny's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.502266179883096,
-     53.07406498124092
-    ]
-   },
-   "properties": {
-    "name": "Cleary's House",
-    "layer": "houses",
-    "notes": null,
-    "category": "house",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -8.435667583140761,
      53.08304688925678
     ]
@@ -6510,74 +6595,6 @@
     "notes": null,
     "category": "house",
     "townland": "knockmoyle-east"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.48476446448982,
-     53.068705286355126
-    ]
-   },
-   "properties": {
-    "name": "Cobbler's Workshop",
-    "layer": "buildings",
-    "notes": null,
-    "category": "building",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.499029416929536,
-     53.07066658608674
-    ]
-   },
-   "properties": {
-    "name": "Larry Martin's Workshop",
-    "layer": "buildings",
-    "notes": "type = workshop. Larry Martin was a carpenter.",
-    "category": "other",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.48932694770114,
-     53.06817357897052
-    ]
-   },
-   "properties": {
-    "name": "Murray's Shop",
-    "layer": "buildings",
-    "notes": null,
-    "category": "shop",
-    "townland": "laggoo"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -8.485834501714171,
-     53.068603711217456
-    ]
-   },
-   "properties": {
-    "name": "Cleary's Shop",
-    "layer": "buildings",
-    "notes": null,
-    "category": "shop",
-    "townland": "laggoo"
    }
   },
   {
