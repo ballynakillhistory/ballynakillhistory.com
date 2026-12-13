@@ -14008,6 +14008,669 @@
     "category": "other",
     "townland": "curragh"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.489498311694382,
+     53.0880610532576
+    ]
+   },
+   "properties": {
+    "name": "The Mill Gate",
+    "layer": "placenames",
+    "notes": "Related to McAnish's Sawmill. Location not exact.",
+    "category": "gate",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.484192872971237,
+     53.079379690678664
+    ]
+   },
+   "properties": {
+    "name": "Mass Path",
+    "layer": "placenames",
+    "notes": null,
+    "category": "mass path",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.48479808577063,
+     53.08578655372672
+    ]
+   },
+   "properties": {
+    "name": "The Quarry Field",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.483008188820033,
+     53.08626772403448
+    ]
+   },
+   "properties": {
+    "name": "The Quarry",
+    "layer": "placenames",
+    "notes": null,
+    "category": "other",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4846206733999,
+     53.08249458691885
+    ]
+   },
+   "properties": {
+    "name": "Middle Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "sub-townland",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4885352933473,
+     53.08318682364398
+    ]
+   },
+   "properties": {
+    "name": "Ringfort",
+    "layer": "placenames",
+    "notes": "This is known as a ringfort but not recorded as one, it is worth investigation.",
+    "category": "fort",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.479854552996915,
+     53.08585086650095
+    ]
+   },
+   "properties": {
+    "name": "The Swing Gate",
+    "layer": "placenames",
+    "notes": "There were 2 gates known as \"The Swing Gate\".",
+    "category": "gate",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.477818830436725,
+     53.08555100047556
+    ]
+   },
+   "properties": {
+    "name": "The Lawn",
+    "layer": "placenames",
+    "notes": "This covers 2 fields.",
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.478089001483923,
+     53.08656611997903
+    ]
+   },
+   "properties": {
+    "name": "Mary's Well",
+    "layer": "placenames",
+    "notes": null,
+    "category": "well",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.47414361458066,
+     53.08452579599781
+    ]
+   },
+   "properties": {
+    "name": "The Yard",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.473847265978485,
+     53.084114848998404
+    ]
+   },
+   "properties": {
+    "name": "The Orchard",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.475432689061785,
+     53.08425708389904
+    ]
+   },
+   "properties": {
+    "name": "Watering Hole",
+    "layer": "placenames",
+    "notes": "This was used for horses.",
+    "category": "creek",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.475734890853184,
+     53.08351308880482
+    ]
+   },
+   "properties": {
+    "name": "The Ice House",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.479612883813585,
+     53.08536168180467
+    ]
+   },
+   "properties": {
+    "name": "The Pleasure Gardens",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.47882143180001,
+     53.08480897591632
+    ]
+   },
+   "properties": {
+    "name": "The Tennis Court",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.480069855981775,
+     53.084465299645835
+    ]
+   },
+   "properties": {
+    "name": "The Walled Garden",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.479165101368043,
+     53.08352213905452
+    ]
+   },
+   "properties": {
+    "name": "Forge Hill",
+    "layer": "placenames",
+    "notes": null,
+    "category": "hill or hills",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.479100783693163,
+     53.0827227948597
+    ]
+   },
+   "properties": {
+    "name": "Bull Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.476407873858799,
+     53.082629409531364
+    ]
+   },
+   "properties": {
+    "name": "The Penal Altar",
+    "layer": "placenames",
+    "notes": null,
+    "category": "mass rock",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.476354242534413,
+     53.08259881845092
+    ]
+   },
+   "properties": {
+    "name": "Tobar Mac Duagh",
+    "layer": "placenames",
+    "notes": "It was said that people visited this well before going to America.",
+    "category": "well",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.475675322410876,
+     53.082293954864205
+    ]
+   },
+   "properties": {
+    "name": "Well Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.472715700249404,
+     53.0819631896158
+    ]
+   },
+   "properties": {
+    "name": "New Orchard",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.470766425474483,
+     53.082614089486924
+    ]
+   },
+   "properties": {
+    "name": "Old Orchard",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.46728929622588,
+     53.08166835949578
+    ]
+   },
+   "properties": {
+    "name": "Brick Park",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.472053688574157,
+     53.08471661432579
+    ]
+   },
+   "properties": {
+    "name": "Cregg Park",
+    "layer": "placenames",
+    "notes": "This covers 2 fields.",
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.480531639898206,
+     53.08305147396428
+    ]
+   },
+   "properties": {
+    "name": "Mahony's Stile",
+    "layer": "placenames",
+    "notes": null,
+    "category": "other",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.474570729937263,
+     53.087054735978825
+    ]
+   },
+   "properties": {
+    "name": "Power's Bridge",
+    "layer": "placenames",
+    "notes": null,
+    "category": "bridge",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.467748903945719,
+     53.08374775459456
+    ]
+   },
+   "properties": {
+    "name": "Fattening Park",
+    "layer": "placenames",
+    "notes": "",
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.471550445220533,
+     53.08042535065369
+    ]
+   },
+   "properties": {
+    "name": "Lorcain's Plot",
+    "layer": "placenames",
+    "notes": "Pronounced \"Lurkin\". There was a house here that the Larkins of Marblehill are said to have come from. It was mentioned in a rhyme by Jack Rafferty: \"Poll na Nine not finished (a place in Clare), Lorcain's plot not tilled.\"",
+    "category": "field",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.440565945303758,
+     53.098254844805886
+    ]
+   },
+   "properties": {
+    "name": "The Marl Hole",
+    "layer": "placenames",
+    "notes": null,
+    "category": "hole",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432694863817089,
+     53.100200646959195
+    ]
+   },
+   "properties": {
+    "name": "The Hollow",
+    "layer": "placenames",
+    "notes": null,
+    "category": "field",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.478918873955232,
+     53.08392069979667
+    ]
+   },
+   "properties": {
+    "name": "Grady's House",
+    "layer": "houses",
+    "notes": "These were small tenant houses.",
+    "category": "house",
+    "townland": "marblehill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.440749407152175,
+     53.09680811656797
+    ]
+   },
+   "properties": {
+    "name": "Henchin's House",
+    "layer": "houses",
+    "notes": "\"Hinchey's\" was also said.",
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.436625864255788,
+     53.102077324841986
+    ]
+   },
+   "properties": {
+    "name": "Fahy's House?",
+    "layer": "houses",
+    "notes": "Unsure about this.",
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.436953389347682,
+     53.10253567652277
+    ]
+   },
+   "properties": {
+    "name": "Stewart's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.434311974792859,
+     53.10102093837162
+    ]
+   },
+   "properties": {
+    "name": "Conway's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.432463466632111,
+     53.09901876272359
+    ]
+   },
+   "properties": {
+    "name": "Nevin's House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.43288191842138,
+     53.09816493381624
+    ]
+   },
+   "properties": {
+    "name": "Hayes' House",
+    "layer": "houses",
+    "notes": null,
+    "category": "house",
+    "townland": "lissaniska"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.47195985501832,
+     53.08901826113221
+    ]
+   },
+   "properties": {
+    "name": "The Moss House",
+    "layer": "buildings",
+    "notes": "Used by the ladies of Marblehill House for leisure. Location not exact.",
+    "category": "building",
+    "townland": "marblehill"
+   }
   }
  ]
 }
