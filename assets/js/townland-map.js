@@ -145,10 +145,27 @@ const FULL_LABEL_ZOOM_DELTA = 2;
 // ground scale rather than to whatever width the visitor's screen happens to be.
 const REFERENCE_CONTAINER_WIDTH = 1200; // matches --content-width, an arbitrary but fixed reference
 
-function declutterLabels(map, items, initialZoom) {
+// Overview map only: point labels stay hidden until the visitor has zoomed in this many levels
+// from the opening view (measured on the same width-normalised scale as above) — at the
+// parish-wide view 600+ point labels are just clutter. Per-townland pages pass no minimum.
+const OVERVIEW_POINT_LABEL_MIN_ZOOM_DELTA = 2.5;
+// ...and the overview's "show every label regardless of overlap" fallback kicks in later than a
+// single townland's (FULL_LABEL_ZOOM_DELTA), since forcing 1000+ overlapping labels is what
+// made zooming slow.
+const OVERVIEW_FORCE_ALL_ZOOM_DELTA = 4;
+// On a narrow (phone) map the width normalisation above pushes the threshold ~2 zoom levels
+// further in than on desktop, which is too late on a small screen — so labels start this many
+// levels earlier there.
+const NARROW_MAP_MAX_WIDTH = 600;
+const NARROW_MAP_POINT_LABEL_ZOOM_BONUS = 1;
+
+function declutterLabels(map, items, initialZoom, minZoomDelta = null, forceAllDelta = FULL_LABEL_ZOOM_DELTA) {
   const normalizedInitialZoom =
     initialZoom + Math.log2(REFERENCE_CONTAINER_WIDTH / map.getSize().x);
-  const forceAll = map.getZoom() >= normalizedInitialZoom + FULL_LABEL_ZOOM_DELTA;
+  const narrowBonus = map.getSize().x <= NARROW_MAP_MAX_WIDTH ? NARROW_MAP_POINT_LABEL_ZOOM_BONUS : 0;
+  const tooFarOut =
+    minZoomDelta !== null && map.getZoom() < normalizedInitialZoom + minZoomDelta - narrowBonus;
+  const forceAll = map.getZoom() >= normalizedInitialZoom + forceAllDelta;
 
   // Re-running this over the full point set (600+ on the overview map) on every zoom step is
   // what made zooming feel laggy — most of them are off-screen at any given time, and zooming
@@ -172,6 +189,13 @@ function declutterLabels(map, items, initialZoom) {
     const el = item.marker.getTooltip()?.getElement();
     if (el) item.size = { width: el.offsetWidth, height: el.offsetHeight };
   });
+
+  // Gate runs after the measuring pass on purpose: a display:none tooltip measures 0x0, and
+  // that size is cached for good, which would make every label look collision-free later.
+  if (tooFarOut) {
+    visible.forEach((item) => item.marker.getTooltip()?.getElement()?.style.setProperty("display", "none"));
+    return;
+  }
 
   function candidateRect(item, dir) {
     const pt = map.latLngToContainerPoint(item.marker.getLatLng());
@@ -461,6 +485,20 @@ async function initTownlandMap(el) {
         offset: offsetFor("right"),
         className: "point-label",
       });
+      // A label is a much bigger tap target than the 6px point itself, which is hard to hit on
+      // a phone — so tapping the label opens the same popup. Tooltip elements are rebuilt as
+      // labels open/close, so (re)bind on every open. Ignore the click that ends a map drag
+      // that happened to start on a label.
+      layer.on("tooltipopen", (e) => {
+        const el = e.tooltip.getElement();
+        if (!el || el._labelClickBound) return;
+        el._labelClickBound = true;
+        L.DomEvent.on(el, "click", (ev) => {
+          L.DomEvent.stopPropagation(ev);
+          if (map.dragging.moved()) return;
+          layer.openPopup();
+        });
+      });
       labelItems.push({ marker: layer });
     },
   }).addTo(map);
@@ -474,7 +512,13 @@ async function initTownlandMap(el) {
   const initialZoom = map.getZoom();
 
   function refreshLabels() {
-    declutterLabels(map, labelItems, initialZoom);
+    declutterLabels(
+      map,
+      labelItems,
+      initialZoom,
+      townland ? null : OVERVIEW_POINT_LABEL_MIN_ZOOM_DELTA,
+      townland ? FULL_LABEL_ZOOM_DELTA : OVERVIEW_FORCE_ALL_ZOOM_DELTA,
+    );
     if (townlandLabelItems.length) declutterTownlandLabels(map, townlandLabelItems);
   }
 
@@ -591,7 +635,9 @@ async function initTownlandMap(el) {
       const div = L.DomUtil.create("div", "map-legend");
       // collapsed by default on narrow (mobile) viewports, where the full list eats too much
       // of the map — open by default on wider ones, where it was never a space problem
-      const startCollapsed = window.matchMedia("(max-width: 600px)").matches;
+      // ...and always on the overview map, whose legend is long; single-townland maps have few
+      // entries, so on desktop they stay open
+      const startCollapsed = !townland || window.matchMedia("(max-width: 600px)").matches;
       if (startCollapsed) div.classList.add("collapsed");
       div.innerHTML =
         '<button type="button" class="map-legend-toggle">Legend</button>' +

@@ -648,7 +648,8 @@ body.map-page .townland-map {
   flex-shrink: 0;
 }
 .leaflet-tooltip.point-label {
-  pointer-events: none;
+  pointer-events: auto;
+  cursor: pointer;
   background: #fff;
   border: none;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
